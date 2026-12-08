@@ -4,11 +4,11 @@ A full-stack, approval-based AI assistant foundation with web and desktop interf
 
 > **Status:** Working foundation, not yet an audited production SaaS release. Review `SECURITY.md` and the deployment checklist before exposing an instance to the public internet.
 
-## Source package
+## Source package handoff
 
-The complete source tree is provided in [`mpa-platform-source.zip`](./mpa-platform-source.zip). Extract it to work with the backend, frontend, desktop wrapper, deployment configuration, tests, and CI workflow.
+The source archive is supplied separately as `mpa-platform-source.zip`. Upload that file to the repository root on this branch to make it available alongside this README, then open a pull request to `main`.
 
-## What is included
+## What is included in the source archive
 
 - FastAPI backend with authentication, workspace-aware APIs, database models and migrations
 - Next.js web application for chat, projects, memory, approvals, websites, products, orders, billing and audit history
